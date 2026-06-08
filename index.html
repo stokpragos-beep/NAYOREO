@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NAYOREO CHURROS, RISOL & COFFE - Taste The Future of Snacks & Coffee.">
+  <title>NAYOREO Churros, Risol & Coffe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="image/NAYOREO - 1.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <img class="loader-logo" src="image/NAYOREO - 1.png" alt="Logo NAYOREO">
+    <p>NAYOREO</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="NAYOREO Home">
+        <img class="brand-logo" src="image/NAYOREO - 1.png" alt="Logo NAYOREO">
+        <strong>NAYOREO</strong>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#best-seller">Best Seller</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema">🌙</button>
+        <button class="cart-toggle" id="cartToggle" type="button" aria-label="Buka keranjang">
+          <span>🛒</span>
+          <strong id="cartBadge">0</strong>
+        </button>
+        <a class="btn btn-small" href="https://wa.me/6282132551073?text=Halo%20NAYOREO,%20saya%20mau%20order" target="_blank" rel="noreferrer">Order Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-reveal" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Taste The Future of Snacks & Coffee</p>
+        <h1>Churros, Risol & Coffee Crafted for Modern Lifestyle.</h1>
+        <p>Eat Your OREO With NAYOREO</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/6282132551073?text=Halo%20NAYOREO,%20saya%20mau%20order" target="_blank" rel="noreferrer">Order Sekarang</a>
+          <a class="btn btn-ghost" href="#menu">Lihat Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-counter="1200">0</strong><span>Order</span></div>
+          <div><strong data-counter="35">0</strong><span>Menu</span></div>
+          <div><strong data-counter="4.9">0</strong><span>Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Produk unggulan NAYOREO">
+        <article class="floating-product product-main">
+          <img src="image/MIX%20PLATER.PNG" alt="Mix Platter NAYOREO">
+          <div>
+            <span>Best Pair</span>
+            <strong>Mix Platter</strong>
+          </div>
+        </article>
+        <article class="floating-product product-side top">
+          <img src="image/CHURROS.PNG" alt="Churros NAYOREO" weihth>
+          <strong>Churros</strong>
+        </article>
+        <article class="floating-product product-side bottom">
+          <img src="image/ES%20KOPI%20SUSU%20SPECIAL.png" alt="Es Kopi Susu Special">
+          <strong>Es Kopi Susu Special</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="best section-reveal" id="best-seller">
+      <div class="section-heading">
+        <p class="eyebrow">Best Seller</p>
+        <h2>Produk favorit dalam bento grid neon yang interaktif.</h2>
+      </div>
+      <div class="bento-grid" id="bestSellerGrid"></div>
+    </section>
+
+    <section class="why section-reveal" id="why">
+      <div class="section-heading">
+        <p class="eyebrow">Why Choose Nayoreo</p>
+        <h2>Premium taste, fast service, dan visual brand yang naik kelas.</h2>
+      </div>
+      <div class="why-grid">
+        <article><span>FI</span><h3>Fresh Ingredients</h3><p>Bahan berkualitas setiap hari.</p></article>
+        <article><span>HP</span><h3>Handmade Product</h3><p>Dibuat langsung dengan standar premium.</p></article>
+        <article><span>AP</span><h3>Affordable Price</h3><p>Harga ramah pelajar dan mahasiswa.</p></article>
+        <article><span>FS</span><h3>Fast Service</h3><p>Pelayanan cepat dan ramah.</p></article>
+      </div>
+    </section>
+
+    <section class="menu section-reveal" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Menu NAYOREO</p>
+        <h2>Filter menu modern untuk snack, risol, dan signature drinks.</h2>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Filter kategori menu">
+        <button class="filter-btn active" data-filter="All" type="button">All</button>
+        <button class="filter-btn" data-filter="Snack & Best Seller" type="button">Snack</button>
+        <button class="filter-btn" data-filter="Signature Risol Series" type="button">Risol</button>
+        <button class="filter-btn" data-filter="Oreo Series" type="button">Oreo</button>
+        <button class="filter-btn" data-filter="Regal Series" type="button">Regal</button>
+        <button class="filter-btn" data-filter="Matcha Series" type="button">Matcha</button>
+        <button class="filter-btn" data-filter="Coffee & Signature Drinks" type="button">Coffee</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="gallery section-reveal" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h2>Instagram feed style untuk mood nongkrong favoritmu.</h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="testimoni section-reveal" id="testimoni">
+      <div class="section-heading">
+        <p class="eyebrow">Customer Voice</p>
+        <h2>Kata mereka setelah nyobain NAYOREO.</h2>
+      </div>
+      <div class="testimonial-shell">
+        <div class="testimonial-track" id="testimonialTrack"></div>
+      </div>
+    </section>
+
+    <section class="about section-reveal" id="about">
+      <div class="about-image about-logo-panel">
+        <img src="image/NAYOREO%20-%201.png" alt="Logo dan identitas NAYOREO">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About Us</p>
+        <h2>NAYOREO - Modern snack lab for Gen Z lifestyle.</h2>
+        <p>NAYOREO CHURROS, RISOL & COFFE hadir untuk menghadirkan camilan dan minuman berkualitas dengan cita rasa premium namun tetap terjangkau untuk semua kalangan.</p>
+
+      </div>
+    </section>
+
+    <section class="contact section-reveal" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Order lebih cepat lewat channel resmi NAYOREO.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <a href="https://wa.me/6282132551073" target="_blank" rel="noreferrer"><span><img src="image/LOGO%20WA.jpg" alt="Logo WhatsApp"></span>0821-3255-1073</a>
+          <a href="https://instagram.com/nayooreo" target="_blank" rel="noreferrer"><span><img src="image/LOGO%20IG.jpg" alt="Logo Instagram"></span>@nayooreo</a>
+          <a href="https://tiktok.com/@nayooreo" target="_blank" rel="noreferrer"><span><img src="image/LOGO%20TT%20TIKTOK.avif" alt="Logo TikTok"></span>@nayooreo</a>
+          <p><span><img src="image/logo%20map.png" alt="Logo Maps"></span>RMJQ+XV7, Jl. Tanjungsari Gg. 1, Turen, Kec. Turen, Kabupaten Malang, Jawa Timur 65175</p>
+          <a class="btn" href="https://wa.me/6282132551073?text=Halo%20NAYOREO,%20saya%20mau%20order" target="_blank" rel="noreferrer">Chat WhatsApp</a>
+        </div>
+        <iframe title="Google Maps NAYOREO" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d316.7933773479182!2d112.68967510219308!3d-8.167712645317485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd61f007667d497%3A0x1a223604ef1c93c8!2sChasyah%20Waroeng!5e0!3m2!1sid!2sid!4v1780567405577!5m2!1sid!2sid" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="#home">
+        <img class="brand-logo" src="image/NAYOREO - 1.png" alt="Logo NAYOREO">
+        <strong>NAYOREO</strong>
+      </a>
+      <p>Taste The Future of Snacks & Coffee.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#menu">Menu</a>
+      <a href="#best-seller">Best Seller</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h3>Social Media</h3>
+      <a href="https://instagram.com/nayooreo" target="_blank" rel="noreferrer">Instagram</a>
+      <a href="https://tiktok.com/@nayooreo" target="_blank" rel="noreferrer">TikTok</a>
+      <a href="https://wa.me/6282132551073" target="_blank" rel="noreferrer">WhatsApp</a>
+    </div>
+    <p class="copyright">Copyright 2026 NAYOREO CHURROS, RISOL & COFFE. All rights reserved.</p>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/6282132551073?text=Halo%20NAYOREO,%20saya%20mau%20order" target="_blank" rel="noreferrer" aria-label="Order via WhatsApp">
+    <img src="image/LOGO%20WA.jpg" alt="">
+  </a>
+  <button class="back-top" id="backTop" type="button" aria-label="Kembali ke atas">
+    <img src="image/logo%20beranda.png" alt="">
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Produk berhasil ditambahkan ke keranjang</div>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Keranjang belanja">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Shopping Cart</p>
+        <h2>Keranjang Pesanan</h2>
+      </div>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Tutup keranjang">Close</button>
+    </div>
+    <div class="cart-progress">
+      <span id="cartProgress"></span>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <label class="cart-note">
+      <span>Catatan untuk pesanan</span>
+      <textarea id="cartNote" rows="3" placeholder="Tidak pedas, extra saus, kurangi es"></textarea>
+    </label>
+    <div class="cart-summary">
+      <div><span>Total Item</span><strong id="cartTotalItems">0</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div>
+      <div class="total-pay"><span>Total Bayar</span><strong id="cartTotalPay">Rp0</strong></div>
+      <button class="btn checkout-btn" id="checkoutCart" type="button">Checkout via WhatsApp</button>
+    </div>
+  </aside>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" id="closeLightbox" aria-label="Tutup preview">Close</button>
+    <img src="" alt="Preview gallery" id="lightboxImage">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
